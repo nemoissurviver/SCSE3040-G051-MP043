@@ -1,0 +1,23 @@
+artifact_path: /Users/ronak/SCSE3040-G051-MP043/mlruns/1/models/m-a4c878c908784473bff0f4003be174a5/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.10
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.9.1
+    skops_trusted_types: null
+mlflow_version: 3.18.0
+model_id: m-a4c878c908784473bff0f4003be174a5
+model_size_bytes: 14473881
+model_uuid: m-a4c878c908784473bff0f4003be174a5
+prompts: null
+run_id: 261846d3dc51421381f2c3826ceecc4f
+utc_time_created: '2026-11-25 07:47:01.972206'

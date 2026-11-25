@@ -1,0 +1,12 @@
+
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.git/
+.dvc/cache/
+mlruns/
+mlartifacts/
+data/raw/
+*.log
+.DS_Store

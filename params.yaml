@@ -1,0 +1,35 @@
+
+data:
+  train_path: data/cleaned_train.csv
+  target: delivery_days
+
+features:
+  - distance_km
+  - weight_kg
+  - hub_backlog
+  - pin_code_tier
+  - declared_value_rs
+  - transfers
+  - service
+  - destination
+
+training:
+  test_size: 0.2
+  random_state: 42
+
+models:
+  - name: random_forest_1
+    n_estimators: 100
+    max_depth: 5
+
+  - name: random_forest_2
+    n_estimators: 200
+    max_depth: 10
+
+  - name: random_forest_3
+    n_estimators: 200
+    max_depth: null
+
+mlflow:
+  experiment_name: MP043_Parcel_Delivery
+  tracking_uri: sqlite:///mlflow.db

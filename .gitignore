@@ -1,0 +1,23 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Mac
+.DS_Store
+
+# IDE
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# MLflow temporary files
+mlruns/
+mlflow.db
+
+# Python cache
+.coverage
