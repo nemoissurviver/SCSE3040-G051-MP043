@@ -1,32 +1,54 @@
 
 apiVersion: apps/v1
 kind: Deployment
+
 metadata:
   name: mp043-api
+
 spec:
   replicas: 3
+
   selector:
     matchLabels:
       app: mp043-api
+
   template:
     metadata:
       labels:
         app: mp043-api
+
     spec:
       containers:
-        - name: mp043-api
+        - name: mp043-container
+
           image: mp043-api:1.0
+          imagePullPolicy: IfNotPresent
+
           ports:
             - containerPort: 8000
+              name: http
+
           readinessProbe:
             httpGet:
               path: /health
               port: 8000
-            initialDelaySeconds: 5
+            initialDelaySeconds: 10
             periodSeconds: 10
+            failureThreshold: 6
+
           livenessProbe:
             httpGet:
               path: /health
               port: 8000
-            initialDelaySeconds: 15
+            initialDelaySeconds: 30
             periodSeconds: 20
+            failureThreshold: 3
+
+          resources:
+            requests:
+              cpu: "100m"
+              memory: "256Mi"
+
+            limits:
+              cpu: "1000m"
+              memory: "1Gi"
