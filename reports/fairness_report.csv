@@ -1,0 +1,4 @@
+destination,sample_count,mean_absolute_error
+Metro,93,1.4318141639517155
+Rural,94,2.994516231352467
+Tier-2,113,1.2719147542653968
