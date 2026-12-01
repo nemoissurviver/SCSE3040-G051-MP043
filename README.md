@@ -186,3 +186,11 @@ The FastAPI application can be tested using Swagger UI.
 4. Verify that the API returns the predicted delivery time in days.
 
 5. Check the /health endpoint to confirm that the model is loaded.
+
+## Troubleshooting
+
+- If Docker is unavailable, ensure Docker Desktop is running.
+- If Kubernetes pods are pending, check node status using kubectl get nodes.
+- If the API is inaccessible, verify the Kubernetes service using kubectl get services.
+- If port 8080 is busy, use another local port for port-forwarding.
+- Check application logs using kubectl logs deployment/mp043-api.
