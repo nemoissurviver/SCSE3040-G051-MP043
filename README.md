@@ -171,3 +171,18 @@ The Kubernetes deployment was verified using the following commands:
 All three application replicas reached the Running state.
 The health endpoint returned a healthy status, and the prediction API
 was tested successfully through Swagger UI.
+
+## API Testing
+
+The FastAPI application can be tested using Swagger UI.
+
+1. Start the Kubernetes port-forward:
+   kubectl port-forward service/mp043-svc 8080:80
+
+2. Open http://localhost:8080/docs in a browser.
+
+3. Use the POST /predict endpoint with sample delivery details.
+
+4. Verify that the API returns the predicted delivery time in days.
+
+5. Check the /health endpoint to confirm that the model is loaded.
