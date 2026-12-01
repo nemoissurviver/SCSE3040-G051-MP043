@@ -158,3 +158,16 @@ The deployment was tested successfully.
 - Health endpoint: Healthy
 - Prediction endpoint: HTTP 200 OK
 - Sample prediction: 4.03 days
+
+## Deployment Verification
+
+The Kubernetes deployment was verified using the following commands:
+
+- kubectl get nodes
+- kubectl get pods
+- kubectl get deployments
+- kubectl get services
+
+All three application replicas reached the Running state.
+The health endpoint returned a healthy status, and the prediction API
+was tested successfully through Swagger UI.
