@@ -194,3 +194,13 @@ The FastAPI application can be tested using Swagger UI.
 - If the API is inaccessible, verify the Kubernetes service using kubectl get services.
 - If port 8080 is busy, use another local port for port-forwarding.
 - Check application logs using kubectl logs deployment/mp043-api.
+
+## Project Maintenance
+
+For future maintenance:
+
+- Keep Python dependencies updated in requirements.txt.
+- Rebuild the Docker image after application dependency or code changes.
+- Verify Kubernetes pod health after deployment updates.
+- Review application logs when investigating API issues.
+- Test the prediction and health endpoints after changes.
